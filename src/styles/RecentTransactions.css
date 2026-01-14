@@ -1,0 +1,62 @@
+/* Main container */
+.tx-card {
+  width: 100%; /* full width of eth-card */
+  text-align: left;
+  margin-top: 20px;
+}
+
+/* Heading */
+.tx-card h3 {
+  margin-bottom: 15px;
+  font-size: 1.4rem;
+  color: #4f46e5;
+}
+
+/* Error message */
+.tx-error {
+  color: red;
+  margin-bottom: 10px;
+}
+
+/* Individual transaction item */
+.tx-item {
+  padding: 12px 15px;
+  margin-bottom: 12px;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  background-color: #f9fafb;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+/* Hover effect for each transaction */
+.tx-item:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* Links (tx hash) */
+.tx-item a {
+  color: #4f46e5;
+  text-decoration: none;
+}
+
+.tx-item a:hover {
+  text-decoration: underline;
+}
+
+/* Paragraph spacing inside transaction */
+.tx-item p {
+  margin: 4px 0;
+  font-size: 0.95rem;
+  word-break: break-all;
+}
+
+/* Small screen responsiveness */
+@media (max-width: 600px) {
+  .tx-card {
+    padding: 15px;
+  }
+  .tx-item p {
+    font-size: 0.85rem;
+  }
+}

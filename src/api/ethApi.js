@@ -7,3 +7,6 @@ export const getEthBalance = async (address) => {
     address: address
   });
 };
+
+export const getRecentTransactions = (address) =>
+  axios.get(`${API_BASE_URL}/api/eth/transactions/${address}`);

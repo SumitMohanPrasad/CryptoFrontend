@@ -1,7 +1,10 @@
 import EthBalance from "./components/EthBalance";
 
 function App() {
-  return <EthBalance />;
+  return (<div className="app-container">
+      <EthBalance />
+    </div>
+  );
 }
 
 export default App;

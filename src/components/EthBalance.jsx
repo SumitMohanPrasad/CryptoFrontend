@@ -1,6 +1,8 @@
 import { useState } from "react";
 import { getEthBalance } from "../api/ethApi";
 import "../styles/EthBalance.css";
+import RecentTransactions from "./RecentTransactions";
+
 
 const EthBalance = () => {
   const [address, setAddress] = useState("");
@@ -53,6 +55,9 @@ const EthBalance = () => {
           <p><strong>Balance:</strong> {balance.balanceInEth} ETH</p>
         </div>
       )}
+
+      {balance && <RecentTransactions address={address} />}
+
 
       {error && <p className="eth-error">{error}</p>}
     </div>
